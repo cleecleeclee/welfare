@@ -1,0 +1,1006 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>사회복지 현장실습 준비 · 노원구 선정기관 리스트</title>
+<style>
+:root{
+--bg:#ffffff; --sidebar:#f8fafc; --card:#ffffff; --border:#e2e8f0;
+--text:#0f172a; --text-sub:#475569; --muted:#94a3b8;
+--accent:#4f46e5; --accent-soft:#eef2ff; --accent-line:#c7d2fe;
+--green:#059669; --green-soft:#ecfdf5; --amber:#d97706; --amber-soft:#fffbeb;
+--red:#dc2626; --red-soft:#fef2f2; --shadow:0 1px 2px rgba(15,23,42,.04),0 1px 3px rgba(15,23,42,.06);
+--shadow-md:0 4px 6px -1px rgba(15,23,42,.05),0 2px 4px -2px rgba(15,23,42,.05);
+--radius:12px; --radius-sm:8px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:-apple-system,BlinkMacSystemFont,"Pretendard","Segoe UI",Roboto,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;background:var(--bg);color:var(--text);line-height:1.65;font-size:15px;-webkit-font-smoothing:antialiased}
+.layout{display:flex;min-height:100vh;max-width:1440px;margin:0 auto}
+
+/* Sidebar */
+.sidebar{width:264px;flex-shrink:0;background:var(--sidebar);border-right:1px solid var(--border);padding:28px 18px;position:sticky;top:0;height:100vh;overflow-y:auto}
+.side-brand{font-size:12px;font-weight:700;letter-spacing:.08em;color:var(--accent);text-transform:uppercase;margin-bottom:4px}
+.side-title{font-size:17px;font-weight:700;color:var(--text);margin-bottom:22px;line-height:1.4}
+.nav-group{margin-bottom:22px}
+.nav-label{font-size:11px;font-weight:600;letter-spacing:.06em;color:var(--muted);text-transform:uppercase;padding:0 12px;margin-bottom:8px}
+.nav-item{display:flex;align-items:center;gap:9px;padding:9px 12px;border-radius:var(--radius-sm);color:var(--text-sub);text-decoration:none;font-size:14px;font-weight:500;transition:all .15s;margin-bottom:2px}
+.nav-item:hover{background:#fff;color:var(--text);box-shadow:var(--shadow)}
+.nav-item svg{flex-shrink:0;color:var(--muted)}
+.nav-item:hover svg{color:var(--accent)}
+.nav-sub{display:flex;align-items:center;justify-content:space-between;padding:7px 12px 7px 22px;border-radius:var(--radius-sm);color:var(--text-sub);text-decoration:none;font-size:13.5px;transition:all .15s;margin-bottom:1px}
+.nav-sub:hover{background:#fff;color:var(--accent)}
+.nav-num{font-size:11px;font-weight:600;color:var(--muted);background:#fff;border:1px solid var(--border);border-radius:20px;padding:1px 8px;min-width:26px;text-align:center}
+.side-foot{margin-top:28px;padding-top:18px;border-top:1px solid var(--border);font-size:11.5px;color:var(--muted);line-height:1.6}
+
+/* Main */
+.main{flex:1;min-width:0;padding:44px 48px 80px}
+.page-head{margin-bottom:36px}
+.page-eyebrow{display:inline-flex;align-items:center;gap:6px;font-size:12.5px;font-weight:600;color:var(--accent);background:var(--accent-soft);border:1px solid var(--accent-line);padding:5px 12px;border-radius:20px;margin-bottom:14px}
+.page-head h1{font-size:30px;font-weight:800;letter-spacing:-.02em;line-height:1.25;margin-bottom:10px}
+.page-head .sub{font-size:15px;color:var(--text-sub);max-width:680px}
+.meta-row{display:flex;gap:8px;flex-wrap:wrap;margin-top:18px}
+.meta-pill{font-size:12.5px;color:var(--text-sub);background:var(--sidebar);border:1px solid var(--border);border-radius:8px;padding:5px 11px}
+.meta-pill b{color:var(--text);font-weight:700}
+
+section.block{margin-bottom:44px;scroll-margin-top:24px}
+.block-title{display:flex;align-items:center;gap:11px;font-size:20px;font-weight:750;letter-spacing:-.01em;margin-bottom:6px}
+.block-title .idx{display:inline-flex;align-items:center;justify-content:center;width:28px;height:28px;background:var(--text);color:#fff;border-radius:8px;font-size:14px;font-weight:700}
+.block-desc{font-size:14px;color:var(--text-sub);margin-bottom:20px;padding-left:39px}
+
+/* Framework cards (문제→해결→효과) */
+.fw-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-bottom:22px}
+.fw-card{background:var(--card);border:1px solid var(--border);border-radius:var(--radius);padding:18px;box-shadow:var(--shadow)}
+.fw-card .fw-tag{font-size:11.5px;font-weight:700;letter-spacing:.04em;text-transform:uppercase;margin-bottom:8px;display:inline-block}
+.fw-card.fw-1 .fw-tag{color:var(--red)} .fw-card.fw-1{border-top:3px solid var(--red)}
+.fw-card.fw-2 .fw-tag{color:var(--accent)} .fw-card.fw-2{border-top:3px solid var(--accent)}
+.fw-card.fw-3 .fw-tag{color:var(--green)} .fw-card.fw-3{border-top:3px solid var(--green)}
+.fw-card p{font-size:13.5px;color:var(--text-sub);line-height:1.6}
+.fw-card strong{color:var(--text)}
+
+/* Checklist cards */
+.check-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}
+.check-card{background:var(--card);border:1px solid var(--border);border-radius:var(--radius);padding:20px 22px;box-shadow:var(--shadow);transition:box-shadow .15s}
+.check-card:hover{box-shadow:var(--shadow-md)}
+.check-card h4{font-size:15.5px;font-weight:700;margin-bottom:12px;display:flex;align-items:center;gap:9px}
+.check-card h4 .dot{width:8px;height:8px;border-radius:50%;background:var(--accent);flex-shrink:0}
+.check-list{list-style:none;display:flex;flex-direction:column;gap:9px}
+.check-list li{position:relative;padding-left:26px;font-size:13.7px;color:var(--text-sub);line-height:1.55}
+.check-list li::before{content:"";position:absolute;left:0;top:3px;width:16px;height:16px;border:1.5px solid var(--accent-line);border-radius:5px;background:var(--accent-soft)}
+.check-list li::after{content:"✓";position:absolute;left:3px;top:1px;font-size:11px;font-weight:800;color:var(--accent)}
+.check-list li b{color:var(--text);font-weight:650}
+
+/* Callout */
+.callout{display:flex;gap:13px;background:var(--amber-soft);border:1px solid #fde68a;border-left:3px solid var(--amber);border-radius:var(--radius-sm);padding:15px 18px;margin:18px 0}
+.callout.warn{background:var(--red-soft);border-color:#fecaca;border-left-color:var(--red)}
+.callout.info{background:var(--accent-soft);border-color:var(--accent-line);border-left-color:var(--accent)}
+.callout .ic{flex-shrink:0;margin-top:1px}
+.callout .ic.a{color:var(--amber)} .callout.warn .ic{color:var(--red)} .callout.info .ic{color:var(--accent)}
+.callout p{font-size:13.6px;color:var(--text-sub);line-height:1.6}
+.callout p b{color:var(--text)}
+.callout .ttl{font-weight:700;color:var(--text);font-size:14px;margin-bottom:3px;display:block}
+
+/* Timeline */
+.timeline{display:grid;grid-template-columns:repeat(4,1fr);gap:0;margin:6px 0 4px;position:relative}
+.tl-step{position:relative;padding:0 8px}
+.tl-step::before{content:"";position:absolute;top:15px;left:50%;right:-50%;height:2px;background:var(--border);z-index:0}
+.tl-step:last-child::before{display:none}
+.tl-dot{position:relative;z-index:1;width:32px;height:32px;border-radius:50%;background:#fff;border:2px solid var(--accent);color:var(--accent);display:flex;align-items:center;justify-content:center;font-weight:700;font-size:13px;margin-bottom:10px}
+.tl-step.done .tl-dot{background:var(--accent);color:#fff}
+.tl-step h5{font-size:14px;font-weight:700;margin-bottom:3px}
+.tl-step p{font-size:12.5px;color:var(--text-sub);line-height:1.5}
+.tl-step .when{font-size:11.5px;font-weight:600;color:var(--accent);margin-bottom:4px}
+
+/* Institution table */
+.filter-bar{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:20px;align-items:center}
+.filter-bar .fb-label{font-size:12.5px;color:var(--muted);font-weight:600;margin-right:2px}
+.chip{font-size:13px;font-weight:600;padding:6px 14px;border-radius:20px;border:1px solid var(--border);background:#fff;color:var(--text-sub);cursor:pointer;transition:all .15s}
+.chip:hover{border-color:var(--accent-line);color:var(--accent)}
+.chip.active{background:var(--text);color:#fff;border-color:var(--text)}
+
+.inst-section{margin-bottom:30px;scroll-margin-top:24px}
+.section-head{display:flex;align-items:baseline;gap:10px;margin-bottom:12px;padding-bottom:8px;border-bottom:2px solid var(--border)}
+.section-head h3{font-size:16.5px;font-weight:750}
+.section-count{font-size:12.5px;font-weight:600;color:var(--muted)}
+.table-scroll{overflow-x:auto;border:1px solid var(--border);border-radius:var(--radius);box-shadow:var(--shadow);background:#fff}
+.inst-table{width:100%;border-collapse:collapse;font-size:13.5px;min-width:620px}
+.inst-table thead th{background:var(--sidebar);text-align:left;padding:11px 16px;font-size:12px;font-weight:700;color:var(--text-sub);letter-spacing:.02em;border-bottom:1px solid var(--border);white-space:nowrap}
+.inst-table tbody td{padding:12px 16px;border-bottom:1px solid #f1f5f9;vertical-align:top}
+.inst-table tbody tr.addr-row td{padding-top:0;padding-bottom:12px;border-bottom:1px solid #f1f5f9}
+.inst-table tbody tr:not(.addr-row) td{border-bottom:none;padding-bottom:4px}
+.name-wrap{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.org-name{font-weight:700;color:var(--text);font-size:14px}
+.org-type{font-size:12px;color:var(--muted);margin-top:2px}
+.c-tel{font-variant-numeric:tabular-nums;color:var(--text-sub);white-space:nowrap}
+.c-amt{font-variant-numeric:tabular-nums;font-weight:600;color:var(--text);white-space:nowrap}
+.c-valid{font-size:12.5px;color:var(--text-sub);font-variant-numeric:tabular-nums;white-space:nowrap}
+.addr-cell{font-size:12.5px;color:var(--muted)}
+.muted{color:var(--muted)}
+.hp-link{display:inline-flex;align-items:center;gap:4px;font-size:12.5px;font-weight:600;color:var(--accent);text-decoration:none;background:var(--accent-soft);border:1px solid var(--accent-line);padding:4px 10px;border-radius:7px;white-space:nowrap;transition:all .15s}
+.hp-link:hover{background:var(--accent);color:#fff;border-color:var(--accent)}
+.hp-none{font-size:12px;color:var(--muted)}
+.badge{font-size:10.5px;font-weight:700;padding:2px 8px;border-radius:20px;white-space:nowrap}
+.badge-verified{background:var(--green-soft);color:var(--green);border:1px solid #a7f3d0}
+
+/* Resource cards */
+.res-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}
+.res-card{background:var(--card);border:1px solid var(--border);border-radius:var(--radius);padding:20px;box-shadow:var(--shadow);text-decoration:none;color:inherit;transition:all .15s;display:block}
+.res-card:hover{box-shadow:var(--shadow-md);border-color:var(--accent-line);transform:translateY(-1px)}
+.res-card .res-top{display:flex;align-items:center;justify-content:space-between;margin-bottom:8px}
+.res-card h4{font-size:15px;font-weight:700}
+.res-card .res-url{font-size:12px;color:var(--accent);font-weight:500}
+.res-card p{font-size:13px;color:var(--text-sub);line-height:1.55}
+.res-card .arrow{color:var(--muted)}
+.res-card:hover .arrow{color:var(--accent)}
+
+.disclaimer{margin-top:40px;padding:18px 20px;background:var(--sidebar);border:1px solid var(--border);border-radius:var(--radius);font-size:12.5px;color:var(--muted);line-height:1.7}
+.disclaimer b{color:var(--text-sub)}
+
+@media(max-width:1080px){
+.fw-grid,.check-grid,.res-grid{grid-template-columns:1fr}
+.timeline{grid-template-columns:1fr 1fr}
+.tl-step::before{display:none}
+}
+@media(max-width:860px){
+.sidebar{display:none}
+.main{padding:28px 20px 60px}
+.page-head h1{font-size:24px}
+}
+@media print{
+.sidebar,.filter-bar{display:none}
+.main{padding:0}
+body{font-size:12px}
+.check-card,.fw-card,.res-card,.table-scroll{box-shadow:none;break-inside:avoid}
+}
+</style>
+</head>
+<body>
+<div class="layout">
+<aside class="sidebar">
+<div class="side-brand">Field Practicum</div>
+<div class="side-title">사회복지 현장실습<br>준비 가이드</div>
+<nav class="nav-group">
+<div class="nav-label">가이드</div>
+<a href="#overview" class="nav-item"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 11l3 3L22 4M21 12v7a2 2 0 01-2 2H5a2 2 0 01-2-2V5a2 2 0 012-2h11"/></svg>실습 개요·요건</a>
+<a href="#checklist" class="nav-item"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2M9 5a2 2 0 002 2h2a2 2 0 002-2M9 5a2 2 0 012-2h2a2 2 0 012 2m-6 9l2 2 4-4"/></svg>확인사항 체크리스트</a>
+<a href="#caution" class="nav-item"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M10.29 3.86L1.82 18a2 2 0 001.71 3h16.94a2 2 0 001.71-3L13.71 3.86a2 2 0 00-3.42 0zM12 9v4M12 17h.01"/></svg>주의할 점</a>
+<a href="#timeline" class="nav-item"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>신청 절차·일정</a>
+</nav>
+<nav class="nav-group">
+<div class="nav-label">노원구 선정기관 64곳</div>
+<a href="#institutions" class="nav-item"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 21h18M5 21V7l8-4v18M19 21V11l-6-4"/></svg>기관 리스트</a>
+<a href="#g-0" class="nav-sub">종합사회복지관 <span class="nav-num">9</span></a>
+<a href="#g-1" class="nav-sub">노인복지관 <span class="nav-num">4</span></a>
+<a href="#g-2" class="nav-sub">장애인복지관 <span class="nav-num">6</span></a>
+<a href="#g-3" class="nav-sub">노인 요양·재가 <span class="nav-num">12</span></a>
+<a href="#g-4" class="nav-sub">장애인 이용·거주·직업 <span class="nav-num">19</span></a>
+<a href="#g-5" class="nav-sub">아동·기타 <span class="nav-num">14</span></a>
+</nav>
+<nav class="nav-group">
+<div class="nav-label">신청 사이트</div>
+<a href="#resources" class="nav-item"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M10 13a5 5 0 007.54.54l3-3a5 5 0 00-7.07-7.07l-1.72 1.71M14 11a5 5 0 00-7.54-.54l-3 3a5 5 0 007.07 7.07l1.71-1.71"/></svg>바로가기 링크</a>
+</nav>
+<div class="side-foot">
+데이터 기준일 · 2026-07-14<br>
+출처 · 한국사회복지사협회 현장실습센터(welfare.net) 실습기관 선정현황 API + 각 기관 공식 홈페이지
+</div>
+</aside>
+
+<main class="main">
+<div class="page-head">
+<span class="page-eyebrow"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></svg>사회복지사 2급 자격 취득 · 현장실습 단계</span>
+<h1>현장실습 확인사항 &amp; 노원구 선정 실습기관 리스트</h1>
+<p class="sub">수강 완료 후 실습 단계에 진입한 예비 사회복지사를 위한 준비 가이드입니다. 실습 전 반드시 확인할 사항과 주의점, 그리고 서울 노원구에서 <b>현재 &lsquo;선정(정상)&rsquo; 상태</b>인 실습기관 64곳을 홈페이지와 함께 정리했습니다.</p>
+<div class="meta-row">
+<span class="meta-pill">노원구 선정기관 <b>64곳</b></span>
+<span class="meta-pill">홈페이지 확인 <b>14곳</b></span>
+<span class="meta-pill">필수 실습시간 <b>160시간 / 20일</b></span>
+<span class="meta-pill">실습세미나 <b>별도 30시간</b></span>
+</div>
+</div>
+
+<!-- 1. 개요 -->
+<section class="block" id="overview">
+<div class="block-title"><span class="idx">1</span>실습 개요 &amp; 이수 요건</div>
+<p class="block-desc">먼저 &lsquo;무엇을, 얼마나, 어떤 조건에서&rsquo; 해야 하는지를 정확히 알아야 기관을 잘못 선택하는 실수를 막을 수 있습니다.</p>
+<div class="fw-grid">
+<div class="fw-card fw-1">
+<span class="fw-tag">문제 인식</span>
+<p><strong>실습은 &lsquo;아무 기관&rsquo;에서 되는 게 아닙니다.</strong> 협회가 선정한 기관 + 자격 요건을 갖춘 실습지도자 아래에서 정해진 시간을 채워야만 학점·자격으로 인정됩니다. 조건을 놓치면 실습 자체가 무효가 됩니다.</p>
+</div>
+<div class="fw-card fw-2">
+<span class="fw-tag">해결 방향</span>
+<p><strong>&ldquo;선정기관 + 시수 + 지도자 요건&rdquo; 3가지를 먼저 고정</strong>하고 기관을 찾습니다. 아래 체크리스트로 내 이수과목·실습시기·거주지 조건을 대조한 뒤, 노원구 선정기관 리스트에서 지원처를 좁힙니다.</p>
+</div>
+<div class="fw-card fw-3">
+<span class="fw-tag">기대 효과</span>
+<p><strong>인정 불가 리스크 제거 + 지원 낭비 최소화.</strong> 유효기간이 살아있는 선정기관에만 지원하게 되고, 모집 시즌·서류를 미리 맞춰 합격 확률을 높일 수 있습니다.</p>
+</div>
+</div>
+
+<div class="check-grid">
+<div class="check-card">
+<h4><span class="dot"></span>필수 이수 시간 (2020년 이후 신 기준)</h4>
+<ul class="check-list">
+<li><b>기관실습 160시간</b> · 총 20일, 하루 8시간 기준</li>
+<li><b>실습세미나 30시간</b> · 학교/양성기관에서 별도 이수 (실습 지도 수업)</li>
+<li>1일 <b>8시간 초과 실습 인정 불가</b> — 몰아서 채우기 안 됨</li>
+<li>실습 시작 전 <b>사회복지현장실습 교과목 수강 신청</b>이 되어 있어야 함</li>
+</ul>
+</div>
+<div class="check-card">
+<h4><span class="dot"></span>실습지도자 자격 요건 (기관 확인 필수)</h4>
+<ul class="check-list">
+<li>사회복지사 <b>1급 취득 후 실무 3년 이상</b>, 또는</li>
+<li>사회복지사 <b>2급 취득 후 실무 5년 이상</b></li>
+<li>전년도 <b>8시간 이상 보수교육</b> 이수자</li>
+<li>해당 기관에 <b>상근</b> + 지도자 1인당 <b>학생 5명 이내</b></li>
+</ul>
+</div>
+</div>
+<div class="callout info">
+<span class="ic"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 16v-4M12 8h.01"/></svg></span>
+<p><span class="ttl">시간 기준은 학교·양성기관마다 세부 규정이 다를 수 있습니다</span>본인이 등록한 <b>대학/평생교육원/학점은행 과정의 실습 지침</b>을 반드시 함께 확인하세요. 위 기준은 한국사회복지사협회 공통 기준이며, 최종 인정 여부는 소속 교육기관 규정을 따릅니다.</p>
+</div>
+</section>
+
+<!-- 2. 체크리스트 -->
+<section class="block" id="checklist">
+<div class="block-title"><span class="idx">2</span>실습 시작 전 확인사항 체크리스트</div>
+<p class="block-desc">지원 &rarr; 선발 &rarr; 실습 시작 전까지 순서대로 점검하세요.</p>
+<div class="check-grid">
+<div class="check-card">
+<h4><span class="dot"></span>① 내 자격·수강 상태</h4>
+<ul class="check-list">
+<li>사회복지 <b>필수/선택 교과목 이수</b> 완료 여부</li>
+<li>&lsquo;<b>사회복지현장실습</b>&rsquo; 교과목이 실습 학기에 <b>수강 등록</b>되어 있는가</li>
+<li>실습세미나(30시간) 진행 일정 확인</li>
+<li>학점은행제라면 <b>학습자 등록·전공 배정</b> 상태 확인</li>
+</ul>
+</div>
+<div class="check-card">
+<h4><span class="dot"></span>② 기관 선택 조건</h4>
+<ul class="check-list">
+<li>협회 <b>선정기관인지</b> + <b>선정 유효기간이 실습일까지 유효</b>한지</li>
+<li>기관 <b>실습지도자 자격</b> 충족 여부 (전화로 확인)</li>
+<li>원칙적으로 <b>현재 거주지 지역</b>에서 실습 (부정실습 방지)</li>
+<li>실습 분야가 내 관심/진로와 맞는지 (노인·장애·아동·지역 등)</li>
+</ul>
+</div>
+<div class="check-card">
+<h4><span class="dot"></span>③ 모집·지원 준비물</h4>
+<ul class="check-list">
+<li><b>실습생 프로파일 / 실습신청서</b> (기관·협회 양식)</li>
+<li><b>자기소개서</b> (자유양식이 다수)</li>
+<li><b>개인정보 제공·활용 동의서</b></li>
+<li>재학·성적 증명 등 <b>기관별 추가 서류</b> 확인</li>
+</ul>
+</div>
+<div class="check-card">
+<h4><span class="dot"></span>④ 비용·일정·실무</h4>
+<ul class="check-list">
+<li><b>실습비</b> 확인 (노원구 대체로 <b>8만~20만원</b>, 아래 표 참고)</li>
+<li>중식 제공 여부·근무시간(보통 09:00~18:00)</li>
+<li>실습 기간이 <b>학사 일정·개인 일정</b>과 겹치지 않는지</li>
+<li>필요 시 <b>실습보험</b> 가입 여부 확인</li>
+</ul>
+</div>
+</div>
+</section>
+
+<!-- 3. 주의점 -->
+<section class="block" id="caution">
+<div class="block-title"><span class="idx">3</span>반드시 주의할 점</div>
+<p class="block-desc">아래 항목들은 실습 인정 자체를 좌우하거나, 지원 시기를 놓치게 만드는 흔한 실패 요인입니다.</p>
+<div class="callout warn">
+<span class="ic"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M10.29 3.86L1.82 18a2 2 0 001.71 3h16.94a2 2 0 001.71-3L13.71 3.86a2 2 0 00-3.42 0z"/><path d="M12 9v4M12 17h.01"/></svg></span>
+<p><span class="ttl">선정 &lsquo;유효기간&rsquo;을 반드시 확인 — 만료 기관에서 하면 인정 안 됨</span>기관마다 선정 유효기간(예: <b>2026-01-01 ~ 2028-12-31</b>)이 있습니다. <b>실습 시작·종료일이 이 기간 안</b>에 들어와야 합니다. 아래 리스트에 각 기관 유효기간을 표기해 두었으니 반드시 대조하세요.</p>
+</div>
+<div class="callout">
+<span class="ic a"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg></span>
+<p><span class="ttl">모집 시기가 정해져 있습니다 — 상시 접수가 아닙니다</span>서울 복지관은 보통 <b>하계(여름) 실습 → 5월 중순~6월 초 접수</b>, <b>동계(겨울) 실습 → 11월 초~중순 접수</b> 패턴입니다. <b>오늘(7월 중순)은 하계 실습 접수가 대부분 마감</b>된 시점이므로, 지금 지원 가능한 곳을 개별 확인하거나 <b>2027년 1월 동계 실습(11월경 접수)</b>을 목표로 준비하는 것이 현실적입니다.</p>
+</div>
+<div class="callout warn">
+<span class="ic"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 8A6 6 0 006 8c0 7-3 9-3 9h18s-3-2-3-9M13.73 21a2 2 0 01-3.46 0"/></svg></span>
+<p><span class="ttl">부정실습 금지 — 거주지 원칙 &amp; 실근무 준수</span>원칙적으로 <b>현재 거주지 지역</b>에서 실습해야 하며(타 지역 실습은 학교 문의 필요), 실습 시간·출근을 <b>허위로 기록하면 자격이 취소</b>될 수 있습니다. 지인·가족이 운영/근무하는 기관에서의 실습은 이해충돌로 제한될 수 있으니 사전 확인하세요.</p>
+</div>
+<div class="callout info">
+<span class="ic"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 20h9M16.5 3.5a2.12 2.12 0 013 3L7 19l-4 1 1-4z"/></svg></span>
+<p><span class="ttl">서류·연락은 &lsquo;개별 통보&rsquo; 방식이 많습니다</span>합격 발표를 <b>기관 홈페이지 공고 + 개별 연락</b>으로 하는 곳이 대부분입니다. 지원 후 <b>메일·전화를 자주 확인</b>하고, 서류 파일명은 기관 요청 형식(예: &lsquo;○○○ 실습신청서&rsquo;)에 맞추세요.</p>
+</div>
+</section>
+
+<!-- 4. 절차/일정 -->
+<section class="block" id="timeline">
+<div class="block-title"><span class="idx">4</span>신청 절차 &amp; 일정 흐름</div>
+<p class="block-desc">일반적인 현장실습 진행 순서입니다. 현재 단계는 &lsquo;기관 탐색·지원&rsquo;입니다.</p>
+<div class="timeline">
+<div class="tl-step done">
+<div class="tl-dot">✓</div>
+<div class="when">완료</div>
+<h5>교과목 수강</h5>
+<p>필수·선택 과목 이수 완료</p>
+</div>
+<div class="tl-step done">
+<div class="tl-dot">2</div>
+<div class="when">현재 단계</div>
+<h5>기관 탐색·지원</h5>
+<p>선정기관 확인 → 모집공고 지원 → 서류·면접</p>
+</div>
+<div class="tl-step">
+<div class="tl-dot">3</div>
+<div class="when">실습 시</div>
+<h5>기관실습 160시간</h5>
+<p>20일 · 실습세미나 30시간 병행</p>
+</div>
+<div class="tl-step">
+<div class="tl-dot">4</div>
+<div class="when">종료 후</div>
+<h5>평가·자격 신청</h5>
+<p>실습 확인 → 자격증 신청(협회)</p>
+</div>
+</div>
+</section>
+
+<!-- 5. 기관 리스트 -->
+<section class="block" id="institutions">
+<div class="block-title"><span class="idx">5</span>노원구 선정 실습기관 64곳</div>
+<p class="block-desc">welfare.net 현장실습센터에서 <b>서울 &rsaquo; 노원구 &rsaquo; 선정(정상)</b> 필터로 조회한 전체 기관입니다. 네이버·웹 검색으로 <b>공식 홈페이지가 확인된 14곳</b>에는 링크를 붙였습니다. 실습생을 정기적으로 받는 <b>종합·노인·장애인 복지관</b>을 우선 검토하는 것을 권장합니다.</p>
+
+<div class="callout info">
+<span class="ic"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 16v-4M12 8h.01"/></svg></span>
+<p><span class="ttl">&lsquo;실습생 모집 확인&rsquo; 표시에 대해</span><b>노원1종합사회복지관</b>은 검색 시점에 &lsquo;2026 하계 실습생 모집·선정 공고&rsquo;가 게시되어 있어 실습생을 받는 기관임이 확인되었습니다. 나머지 기관도 대부분 시즌마다 모집하지만, <b>현재 접수 중인지는 각 홈페이지 공지·채용 게시판에서 직접 확인</b>이 필요합니다. 홈페이지 미확인 기관은 <b>전화 문의</b>가 가장 빠릅니다.</p>
+</div>
+
+<div class="filter-bar">
+<span class="fb-label">유형 필터</span>
+<button class="chip active" data-filter="all">전체 64</button>
+<button class="chip" data-filter="종합사회복지관">종합사회복지관 9</button>
+<button class="chip" data-filter="노인복지관">노인복지관 4</button>
+<button class="chip" data-filter="장애인복지관">장애인복지관 6</button>
+<button class="chip" data-filter="노인 요양·재가">노인 요양·재가 12</button>
+<button class="chip" data-filter="장애인 이용·거주·직업">장애인 이용·거주·직업 19</button>
+<button class="chip" data-filter="아동·기타">아동·기타 14</button>
+</div>
+
+<section class="inst-section" data-group="종합사회복지관" id="g-0">
+<div class="section-head">
+<h3>종합사회복지관</h3>
+<span class="section-count">9곳</span>
+</div>
+<div class="table-scroll">
+<table class="inst-table">
+<thead><tr><th>기관명 / 유형</th><th>전화</th><th>실습비</th><th>선정 유효기간</th><th>홈페이지</th></tr></thead>
+<tbody>
+<tr>
+<td class="c-name"><div class="name-wrap"><span class="org-name">공릉종합사회복지관</span></div><div class="org-type">지역사회복지관</div></td>
+<td class="c-tel">02-948-0520</td>
+<td class="c-amt">150,000원</td>
+<td class="c-valid">2026-07-01 ~ 2029-06-30</td>
+<td class="c-hp"><a href="http://www.gongreung.or.kr" target="_blank" rel="noopener" class="hp-link">홈페이지 <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M7 17L17 7M17 7H8M17 7V16"/></svg></a></td>
+</tr>
+<tr class="addr-row"><td colspan="5" class="addr-cell">📍 서울 노원구 동일로 1127 (공릉동, 공릉1단지아파트),</td></tr>
+<tr>
+<td class="c-name"><div class="name-wrap"><span class="org-name">노원1종합사회복지관</span><span class="badge badge-verified">실습생 모집 확인</span></div><div class="org-type">지역사회복지관</div></td>
+<td class="c-tel">02-949-0700</td>
+<td class="c-amt">150,000원</td>
+<td class="c-valid">2026-01-01 ~ 2028-12-31</td>
+<td class="c-hp"><a href="http://www.nowon.or.kr" target="_blank" rel="noopener" class="hp-link">홈페이지 <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M7 17L17 7M17 7H8M17 7V16"/></svg></a></td>
+</tr>
+<tr class="addr-row"><td colspan="5" class="addr-cell">📍 서울 노원구 월계로 372 (월계동, 월계사슴1단지아파트), 노원1종합사회복지관</td></tr>
+<tr>
+<td class="c-name"><div class="name-wrap"><span class="org-name">마들종합사회복지관</span></div><div class="org-type">지역사회복지관</div></td>
+<td class="c-tel">02-971-8387</td>
+<td class="c-amt">150,000원</td>
+<td class="c-valid">2026-01-01 ~ 2028-12-31</td>
+<td class="c-hp"><a href="https://madeul.org" target="_blank" rel="noopener" class="hp-link">홈페이지 <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M7 17L17 7M17 7H8M17 7V16"/></svg></a></td>
+</tr>
+<tr class="addr-row"><td colspan="5" class="addr-cell">📍 서울특별시 노원구  동일로210길, 22 마들종합사회복지관</td></tr>
+<tr>
+<td class="c-name"><div class="name-wrap"><span class="org-name">북부종합사회복지관</span></div><div class="org-type">지역사회복지관</div></td>
+<td class="c-tel">02-934-7711</td>
+<td class="c-amt">100,000원</td>
+<td class="c-valid">2026-01-01 ~ 2028-12-31</td>
+<td class="c-hp"><a href="http://www.cjbukbu.or.kr" target="_blank" rel="noopener" class="hp-link">홈페이지 <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M7 17L17 7M17 7H8M17 7V16"/></svg></a></td>
+</tr>
+<tr class="addr-row"><td colspan="5" class="addr-cell">📍 서울 노원구 동일로245길 56 (상계동, 북부종합사회복지관),</td></tr>
+<tr>
+<td class="c-name"><div class="name-wrap"><span class="org-name">상계종합사회복지관</span></div><div class="org-type">지역사회복지관</div></td>
+<td class="c-tel">02-951-9930</td>
+<td class="c-amt">150,000원</td>
+<td class="c-valid">2026-01-01 ~ 2028-12-31</td>
+<td class="c-hp"><a href="http://www.sanggyebokji.or.kr" target="_blank" rel="noopener" class="hp-link">홈페이지 <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M7 17L17 7M17 7H8M17 7V16"/></svg></a></td>
+</tr>
+<tr class="addr-row"><td colspan="5" class="addr-cell">📍 서울특별시 노원구  덕릉로115나길, 25</td></tr>
+<tr>
+<td class="c-name"><div class="name-wrap"><span class="org-name">월계종합사회복지관</span></div><div class="org-type">지역사회복지관</div></td>
+<td class="c-tel">02-999-4211</td>
+<td class="c-amt">150,000원</td>
+<td class="c-valid">2026-01-01 ~ 2028-12-31</td>
+<td class="c-hp"><a href="http://www.wwc.or.kr" target="_blank" rel="noopener" class="hp-link">홈페이지 <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M7 17L17 7M17 7H8M17 7V16"/></svg></a></td>
+</tr>
+<tr class="addr-row"><td colspan="5" class="addr-cell">📍 서울 노원구 월계2동, 556</td></tr>
+<tr>
+<td class="c-name"><div class="name-wrap"><span class="org-name">중계종합사회복지관</span></div><div class="org-type">지역사회복지관</div></td>
+<td class="c-tel">02-952-0333</td>
+<td class="c-amt">100,000원</td>
+<td class="c-valid">2026-01-01 ~ 2028-12-31</td>
+<td class="c-hp"><a href="https://www.junggye.or.kr" target="_blank" rel="noopener" class="hp-link">홈페이지 <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M7 17L17 7M17 7H8M17 7V16"/></svg></a></td>
+</tr>
+<tr class="addr-row"><td colspan="5" class="addr-cell">📍 서울 노원구 덕릉로 662 (주공3단지아파트), 중계종합사회복지관</td></tr>
+<tr>
+<td class="c-name"><div class="name-wrap"><span class="org-name">평화종합사회복지관</span></div><div class="org-type">지역사회복지관</div></td>
+<td class="c-tel">02-949-0123</td>
+<td class="c-amt">150,000원</td>
+<td class="c-valid">2026-01-01 ~ 2028-12-31</td>
+<td class="c-hp"><a href="http://www.pyunghwa.or.kr" target="_blank" rel="noopener" class="hp-link">홈페이지 <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M7 17L17 7M17 7H8M17 7V16"/></svg></a></td>
+</tr>
+<tr class="addr-row"><td colspan="5" class="addr-cell">📍 서울 노원구 노원로 331 (중계동, 시영3단지목련아파트),</td></tr>
+<tr>
+<td class="c-name"><div class="name-wrap"><span class="org-name">하계종합사회복지관</span></div><div class="org-type">지역사회복지관</div></td>
+<td class="c-tel">02-6928-0108</td>
+<td class="c-amt">150,000원</td>
+<td class="c-valid">2026-07-01 ~ 2029-06-30</td>
+<td class="c-hp"><a href="http://www.hgwelfare.or.kr" target="_blank" rel="noopener" class="hp-link">홈페이지 <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M7 17L17 7M17 7H8M17 7V16"/></svg></a></td>
+</tr>
+<tr class="addr-row"><td colspan="5" class="addr-cell">📍 서울 노원구 하계동  , 노원로 16길 15</td></tr>
+</tbody>
+</table>
+</div>
+</section>
+<section class="inst-section" data-group="노인복지관" id="g-1">
+<div class="section-head">
+<h3>노인복지관</h3>
+<span class="section-count">4곳</span>
+</div>
+<div class="table-scroll">
+<table class="inst-table">
+<thead><tr><th>기관명 / 유형</th><th>전화</th><th>실습비</th><th>선정 유효기간</th><th>홈페이지</th></tr></thead>
+<tbody>
+<tr>
+<td class="c-name"><div class="name-wrap"><span class="org-name">구립수락노인종합복지관</span></div><div class="org-type">노인복지관</div></td>
+<td class="c-tel">02-939-6060</td>
+<td class="c-amt">100,000원</td>
+<td class="c-valid">2024-07-01 ~ 2027-06-30</td>
+<td class="c-hp"><a href="https://suraknoin.or.kr" target="_blank" rel="noopener" class="hp-link">홈페이지 <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M7 17L17 7M17 7H8M17 7V16"/></svg></a></td>
+</tr>
+<tr class="addr-row"><td colspan="5" class="addr-cell">📍 서울 노원구 수락산로 214 (상계동), 2층 통합사무실</td></tr>
+<tr>
+<td class="c-name"><div class="name-wrap"><span class="org-name">노원노인종합복지관</span></div><div class="org-type">노인복지관</div></td>
+<td class="c-tel">02-948-8540</td>
+<td class="c-amt">100,000원</td>
+<td class="c-valid">2026-01-01 ~ 2028-12-31</td>
+<td class="c-hp"><a href="https://www.nowonsenior.or.kr" target="_blank" rel="noopener" class="hp-link">홈페이지 <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M7 17L17 7M17 7H8M17 7V16"/></svg></a></td>
+</tr>
+<tr class="addr-row"><td colspan="5" class="addr-cell">📍 서울특별시 노원구  노원로16길, 15 주공9단지아파트</td></tr>
+<tr>
+<td class="c-name"><div class="name-wrap"><span class="org-name">월계노인복지관</span></div><div class="org-type">노인복지관</div></td>
+<td class="c-tel">02-909-3273</td>
+<td class="c-amt">100,000원</td>
+<td class="c-valid">2026-01-01 ~ 2028-12-31</td>
+<td class="c-hp"><a href="http://wgcwc.or.kr" target="_blank" rel="noopener" class="hp-link">홈페이지 <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M7 17L17 7M17 7H8M17 7V16"/></svg></a></td>
+</tr>
+<tr class="addr-row"><td colspan="5" class="addr-cell">📍 서울특별시 노원구 월계로42길 9, 1층 월계어르신복지센터</td></tr>
+<tr>
+<td class="c-name"><div class="name-wrap"><span class="org-name">구립공릉노인복지관</span></div><div class="org-type">노인복지관</div></td>
+<td class="c-tel">02-948-6274</td>
+<td class="c-amt">100,000원</td>
+<td class="c-valid">2026-01-01 ~ 2028-12-31</td>
+<td class="c-hp"><span class="hp-none">미확인</span></td>
+</tr>
+<tr class="addr-row"><td colspan="5" class="addr-cell">📍 서울 노원구 공릉로 129 (공릉동), 334-6 공릉노인복지관</td></tr>
+</tbody>
+</table>
+</div>
+</section>
+<section class="inst-section" data-group="장애인복지관" id="g-2">
+<div class="section-head">
+<h3>장애인복지관</h3>
+<span class="section-count">6곳</span>
+</div>
+<div class="table-scroll">
+<table class="inst-table">
+<thead><tr><th>기관명 / 유형</th><th>전화</th><th>실습비</th><th>선정 유효기간</th><th>홈페이지</th></tr></thead>
+<tbody>
+<tr>
+<td class="c-name"><div class="name-wrap"><span class="org-name">서울시립북부장애인종합복지관</span></div><div class="org-type">장애인복지관</div></td>
+<td class="c-tel">02-2092-1700</td>
+<td class="c-amt">100,000원</td>
+<td class="c-valid">2026-01-01 ~ 2028-12-31</td>
+<td class="c-hp"><a href="http://www.internet.or.kr" target="_blank" rel="noopener" class="hp-link">홈페이지 <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M7 17L17 7M17 7H8M17 7V16"/></svg></a></td>
+</tr>
+<tr class="addr-row"><td colspan="5" class="addr-cell">📍 서울 노원구 상계6.7동, 771번지 서울시립북부장애인종합복지관</td></tr>
+<tr>
+<td class="c-name"><div class="name-wrap"><span class="org-name">서울특별시립노원시각장애인복지관</span></div><div class="org-type">장애인복지관</div></td>
+<td class="c-tel">02-950-0114</td>
+<td class="c-amt">100,000원</td>
+<td class="c-valid">2026-01-01 ~ 2028-12-31</td>
+<td class="c-hp"><a href="http://www.nowonblind.or.kr" target="_blank" rel="noopener" class="hp-link">홈페이지 <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M7 17L17 7M17 7H8M17 7V16"/></svg></a></td>
+</tr>
+<tr class="addr-row"><td colspan="5" class="addr-cell">📍 서울 노원구 덕릉로70가길 98 (상계동), 서울특별시립노원시각장애인복지관</td></tr>
+<tr>
+<td class="c-name"><div class="name-wrap"><span class="org-name">다운복지관</span></div><div class="org-type">장애인복지관</div></td>
+<td class="c-tel">02-3296-2114</td>
+<td class="c-amt">100,000원</td>
+<td class="c-valid">2026-01-01 ~ 2028-12-31</td>
+<td class="c-hp"><span class="hp-none">미확인</span></td>
+</tr>
+<tr class="addr-row"><td colspan="5" class="addr-cell">📍 서울 노원구 화랑로 478 (공릉동),</td></tr>
+<tr>
+<td class="c-name"><div class="name-wrap"><span class="org-name">서울시립뇌성마비복지관</span></div><div class="org-type">장애인복지관</div></td>
+<td class="c-tel">02-932-4411</td>
+<td class="c-amt">100,000원</td>
+<td class="c-valid">2026-01-01 ~ 2028-12-31</td>
+<td class="c-hp"><span class="hp-none">미확인</span></td>
+</tr>
+<tr class="addr-row"><td colspan="5" class="addr-cell">📍 서울 노원구 덕릉로70가길 96 (상계동),</td></tr>
+<tr>
+<td class="c-name"><div class="name-wrap"><span class="org-name">서울시립상이군경복지관</span></div><div class="org-type">장애인복지관</div></td>
+<td class="c-tel">02-935-6375</td>
+<td class="c-amt">100,000원</td>
+<td class="c-valid">2026-01-01 ~ 2028-12-31</td>
+<td class="c-hp"><span class="hp-none">미확인</span></td>
+</tr>
+<tr class="addr-row"><td colspan="5" class="addr-cell">📍 서울 노원구 덕릉로70가길 73 (상계동), 서울시립상이군경복지관</td></tr>
+<tr>
+<td class="c-name"><div class="name-wrap"><span class="org-name">성민복지관</span></div><div class="org-type">장애인복지관</div></td>
+<td class="c-tel">02-931-7970</td>
+<td class="c-amt">100,000원</td>
+<td class="c-valid">2026-01-01 ~ 2028-12-31</td>
+<td class="c-hp"><span class="hp-none">미확인</span></td>
+</tr>
+<tr class="addr-row"><td colspan="5" class="addr-cell">📍 서울 노원구 노원로32길 30-3 (상계동), 서울특별시 노원구 노원로32길 30-3 (상계동, 성민복지관)</td></tr>
+</tbody>
+</table>
+</div>
+</section>
+<section class="inst-section" data-group="노인 요양·재가" id="g-3">
+<div class="section-head">
+<h3>노인 요양·재가</h3>
+<span class="section-count">12곳</span>
+</div>
+<div class="table-scroll">
+<table class="inst-table">
+<thead><tr><th>기관명 / 유형</th><th>전화</th><th>실습비</th><th>선정 유효기간</th><th>홈페이지</th></tr></thead>
+<tbody>
+<tr>
+<td class="c-name"><div class="name-wrap"><span class="org-name">가나방문요양</span></div><div class="org-type">재가노인복지시설</div></td>
+<td class="c-tel">02-902-8869</td>
+<td class="c-amt">200,000원</td>
+<td class="c-valid">2024-07-01 ~ 2027-06-30</td>
+<td class="c-hp"><span class="hp-none">미확인</span></td>
+</tr>
+<tr class="addr-row"><td colspan="5" class="addr-cell">📍 <span class="muted">주소 정보 없음</span></td></tr>
+<tr>
+<td class="c-name"><div class="name-wrap"><span class="org-name">고수련노인복지센터</span></div><div class="org-type">재가노인복지시설</div></td>
+<td class="c-tel">02-931-0022</td>
+<td class="c-amt">200,000원</td>
+<td class="c-valid">2025-07-01 ~ 2028-06-30</td>
+<td class="c-hp"><span class="hp-none">미확인</span></td>
+</tr>
+<tr class="addr-row"><td colspan="5" class="addr-cell">📍 서울 노원구 노원로34길 102 (상계동),  2층</td></tr>
+<tr>
+<td class="c-name"><div class="name-wrap"><span class="org-name">구립하계실버센터</span></div><div class="org-type">노인요양시설</div></td>
+<td class="c-tel">02-975-9555</td>
+<td class="c-amt">150,000원</td>
+<td class="c-valid">2026-01-01 ~ 2028-12-31</td>
+<td class="c-hp"><span class="hp-none">미확인</span></td>
+</tr>
+<tr class="addr-row"><td colspan="5" class="addr-cell">📍 서울 노원구 한글비석로 4 (하계동),  구립하계실버센터</td></tr>
+<tr>
+<td class="c-name"><div class="name-wrap"><span class="org-name">길요양원</span></div><div class="org-type">노인요양시설</div></td>
+<td class="c-tel">02-939-6993</td>
+<td class="c-amt">200,000원</td>
+<td class="c-valid">2026-01-01 ~ 2028-12-31</td>
+<td class="c-hp"><span class="hp-none">미확인</span></td>
+</tr>
+<tr class="addr-row"><td colspan="5" class="addr-cell">📍 서울특별시 노원구  한글비석로15길, 48 현대종합상가 4층</td></tr>
+<tr>
+<td class="c-name"><div class="name-wrap"><span class="org-name">노원요양복지원</span></div><div class="org-type">노인요양시설</div></td>
+<td class="c-tel">02-938-0001</td>
+<td class="c-amt">200,000원</td>
+<td class="c-valid">2026-01-01 ~ 2028-12-31</td>
+<td class="c-hp"><span class="hp-none">미확인</span></td>
+</tr>
+<tr class="addr-row"><td colspan="5" class="addr-cell">📍 서울 노원구 노원로 464 (상계동),</td></tr>
+<tr>
+<td class="c-name"><div class="name-wrap"><span class="org-name">누리봄데이케어센터</span></div><div class="org-type">재가노인복지시설</div></td>
+<td class="c-tel">02-939-2220</td>
+<td class="c-amt">120,000원</td>
+<td class="c-valid">2026-07-01 ~ 2029-06-30</td>
+<td class="c-hp"><span class="hp-none">미확인</span></td>
+</tr>
+<tr class="addr-row"><td colspan="5" class="addr-cell">📍 서울 노원구 노원로 479 (대광빌딩), 4층 누리봄데이케어센터</td></tr>
+<tr>
+<td class="c-name"><div class="name-wrap"><span class="org-name">상계동성당데이케어센터</span></div><div class="org-type">재가노인복지시설</div></td>
+<td class="c-tel">02-952-2680</td>
+<td class="c-amt">200,000원</td>
+<td class="c-valid">2026-01-01 ~ 2028-12-31</td>
+<td class="c-hp"><span class="hp-none">미확인</span></td>
+</tr>
+<tr class="addr-row"><td colspan="5" class="addr-cell">📍 서울 노원구 덕릉로 736 (상계동), 상계동성당데이케어센터</td></tr>
+<tr>
+<td class="c-name"><div class="name-wrap"><span class="org-name">서울노인재가복지회</span></div><div class="org-type">재가장기요양기관</div></td>
+<td class="c-tel">02-6052-3837</td>
+<td class="c-amt">200,000원</td>
+<td class="c-valid">2026-07-01 ~ 2029-06-30</td>
+<td class="c-hp"><span class="hp-none">미확인</span></td>
+</tr>
+<tr class="addr-row"><td colspan="5" class="addr-cell">📍 서울 노원구 덕릉로115가길 3, 단독건물</td></tr>
+<tr>
+<td class="c-name"><div class="name-wrap"><span class="org-name">서울시노원구재가노인복지기관</span></div><div class="org-type">재가노인복지시설</div></td>
+<td class="c-tel">02-935-5000</td>
+<td class="c-amt">150,000원</td>
+<td class="c-valid">2026-07-01 ~ 2029-06-30</td>
+<td class="c-hp"><span class="hp-none">미확인</span></td>
+</tr>
+<tr class="addr-row"><td colspan="5" class="addr-cell">📍 서울 노원구 상계로23길 17 (상계동), 원터행복발전소 3층</td></tr>
+<tr>
+<td class="c-name"><div class="name-wrap"><span class="org-name">수락데이케어센터</span></div><div class="org-type">재가노인복지시설</div></td>
+<td class="c-tel">02-2138-0355</td>
+<td class="c-amt">200,000원</td>
+<td class="c-valid">2025-07-01 ~ 2028-06-30</td>
+<td class="c-hp"><span class="hp-none">미확인</span></td>
+</tr>
+<tr class="addr-row"><td colspan="5" class="addr-cell">📍 서울 노원구 수락산로 222 (상계동), 4층</td></tr>
+<tr>
+<td class="c-name"><div class="name-wrap"><span class="org-name">이편한동행사회적협동조합</span></div><div class="org-type">재가노인복지시설</div></td>
+<td class="c-tel">02-933-9201</td>
+<td class="c-amt">200,000원</td>
+<td class="c-valid">2026-01-01 ~ 2028-12-31</td>
+<td class="c-hp"><span class="hp-none">미확인</span></td>
+</tr>
+<tr class="addr-row"><td colspan="5" class="addr-cell">📍 서울 노원구 한글비석로 422, 4층</td></tr>
+<tr>
+<td class="c-name"><div class="name-wrap"><span class="org-name">효사랑나눔데이케어센터</span></div><div class="org-type">재가노인복지시설</div></td>
+<td class="c-tel">02-931-7959</td>
+<td class="c-amt">150,000원</td>
+<td class="c-valid">2026-07-01 ~ 2029-06-30</td>
+<td class="c-hp"><span class="hp-none">미확인</span></td>
+</tr>
+<tr class="addr-row"><td colspan="5" class="addr-cell">📍 서울특별시 노원구 덕릉로 712-4, 2층, 효사랑나눔데이케어센터</td></tr>
+</tbody>
+</table>
+</div>
+</section>
+<section class="inst-section" data-group="장애인 이용·거주·직업" id="g-4">
+<div class="section-head">
+<h3>장애인 이용·거주·직업</h3>
+<span class="section-count">19곳</span>
+</div>
+<div class="table-scroll">
+<table class="inst-table">
+<thead><tr><th>기관명 / 유형</th><th>전화</th><th>실습비</th><th>선정 유효기간</th><th>홈페이지</th></tr></thead>
+<tbody>
+<tr>
+<td class="c-name"><div class="name-wrap"><span class="org-name">가브리엘주간보호센터</span></div><div class="org-type">장애인주간이용시설</div></td>
+<td class="c-tel">02-951-9907</td>
+<td class="c-amt">180,000원</td>
+<td class="c-valid">2024-07-01 ~ 2027-06-30</td>
+<td class="c-hp"><span class="hp-none">미확인</span></td>
+</tr>
+<tr class="addr-row"><td colspan="5" class="addr-cell">📍 서울 노원구 상계5동, 135-25</td></tr>
+<tr>
+<td class="c-name"><div class="name-wrap"><span class="org-name">노원교육복지재단(다모인)</span></div><div class="org-type">장애인보호작업장</div></td>
+<td class="c-tel">02-972-4362</td>
+<td class="c-amt">100,000원</td>
+<td class="c-valid">2026-01-01 ~ 2028-12-31</td>
+<td class="c-hp"><span class="hp-none">미확인</span></td>
+</tr>
+<tr class="addr-row"><td colspan="5" class="addr-cell">📍 서울 노원구 노원로 311 (중계동), 311 중계 제1공단 301</td></tr>
+<tr>
+<td class="c-name"><div class="name-wrap"><span class="org-name">노원시각장애인주간보호센터</span></div><div class="org-type">장애인주간이용시설</div></td>
+<td class="c-tel">02-931-0889</td>
+<td class="c-amt">120,000원</td>
+<td class="c-valid">2026-01-01 ~ 2028-12-31</td>
+<td class="c-hp"><span class="hp-none">미확인</span></td>
+</tr>
+<tr class="addr-row"><td colspan="5" class="addr-cell">📍 서울 노원구 상계2동, 389-401</td></tr>
+<tr>
+<td class="c-name"><div class="name-wrap"><span class="org-name">늘편한집</span></div><div class="org-type">중증장애인 거주시설</div></td>
+<td class="c-tel">02-933-5228</td>
+<td class="c-amt">150,000원</td>
+<td class="c-valid">2026-07-01 ~ 2029-06-30</td>
+<td class="c-hp"><span class="hp-none">미확인</span></td>
+</tr>
+<tr class="addr-row"><td colspan="5" class="addr-cell">📍 서울 노원구 중계로 163 (중계동), 163</td></tr>
+<tr>
+<td class="c-name"><div class="name-wrap"><span class="org-name">다운주간보호센터</span></div><div class="org-type">장애인주간이용시설</div></td>
+<td class="c-tel">070-8255-1025</td>
+<td class="c-amt">150,000원</td>
+<td class="c-valid">2026-07-01 ~ 2029-06-30</td>
+<td class="c-hp"><span class="hp-none">미확인</span></td>
+</tr>
+<tr class="addr-row"><td colspan="5" class="addr-cell">📍 서울 노원구 공릉동  , 656-3</td></tr>
+<tr>
+<td class="c-name"><div class="name-wrap"><span class="org-name">대린직업훈련원</span></div><div class="org-type">장애인직업적응훈련시설</div></td>
+<td class="c-tel">02-939-0607</td>
+<td class="c-amt">100,000원</td>
+<td class="c-valid">2025-07-01 ~ 2028-06-30</td>
+<td class="c-hp"><span class="hp-none">미확인</span></td>
+</tr>
+<tr class="addr-row"><td colspan="5" class="addr-cell">📍 서울특별시 노원구  동일로248길, 30</td></tr>
+<tr>
+<td class="c-name"><div class="name-wrap"><span class="org-name">더홈</span></div><div class="org-type">장애유형별 거주시설</div></td>
+<td class="c-tel">02-930-4635</td>
+<td class="c-amt">150,000원</td>
+<td class="c-valid">2026-01-01 ~ 2028-12-31</td>
+<td class="c-hp"><span class="hp-none">미확인</span></td>
+</tr>
+<tr class="addr-row"><td colspan="5" class="addr-cell">📍 서울특별시 노원구  중계로, 163  더 홈</td></tr>
+<tr>
+<td class="c-name"><div class="name-wrap"><span class="org-name">동천발달장애인주간활동센터</span></div><div class="org-type">장애인주간이용시설</div></td>
+<td class="c-tel">02-976-0563</td>
+<td class="c-amt">110,000원</td>
+<td class="c-valid">2026-01-01 ~ 2028-12-31</td>
+<td class="c-hp"><span class="hp-none">미확인</span></td>
+</tr>
+<tr class="addr-row"><td colspan="5" class="addr-cell">📍 서울 노원구 하계동, 288-1</td></tr>
+<tr>
+<td class="c-name"><div class="name-wrap"><span class="org-name">동천의집</span></div><div class="org-type">장애유형별 거주시설</div></td>
+<td class="c-tel">02-974-9577</td>
+<td class="c-amt">170,000원</td>
+<td class="c-valid">2026-01-01 ~ 2028-12-31</td>
+<td class="c-hp"><span class="hp-none">미확인</span></td>
+</tr>
+<tr class="addr-row"><td colspan="5" class="addr-cell">📍 서울 노원구 노원로18길 41 (하계동), 41 동천의집</td></tr>
+<tr>
+<td class="c-name"><div class="name-wrap"><span class="org-name">동천일리하우스</span></div><div class="org-type">중증장애인 거주시설</div></td>
+<td class="c-tel">02-974-9501</td>
+<td class="c-amt">150,000원</td>
+<td class="c-valid">2024-01-01 ~ 2026-12-31</td>
+<td class="c-hp"><span class="hp-none">미확인</span></td>
+</tr>
+<tr class="addr-row"><td colspan="5" class="addr-cell">📍 서울특별시 노원구  노원로18길, 41 동천일리하우스</td></tr>
+<tr>
+<td class="c-name"><div class="name-wrap"><span class="org-name">발달장애인단기거주시설동천휴</span></div><div class="org-type">장애인단기 거주시설</div></td>
+<td class="c-tel">02-976-0563</td>
+<td class="c-amt">100,000원</td>
+<td class="c-valid">2026-01-01 ~ 2028-12-31</td>
+<td class="c-hp"><span class="hp-none">미확인</span></td>
+</tr>
+<tr class="addr-row"><td colspan="5" class="addr-cell">📍 서울 노원구 노원로18길 41 (하계동),  동천학교 내 1층</td></tr>
+<tr>
+<td class="c-name"><div class="name-wrap"><span class="org-name">베데스다장애인주간보호센터</span></div><div class="org-type">장애인주간이용시설</div></td>
+<td class="c-tel">02-3391-2126</td>
+<td class="c-amt">80,000원</td>
+<td class="c-valid">2026-01-01 ~ 2028-12-31</td>
+<td class="c-hp"><span class="hp-none">미확인</span></td>
+</tr>
+<tr class="addr-row"><td colspan="5" class="addr-cell">📍 서울특별시 노원구  공릉로58마길, 27 나눔아트센터2층</td></tr>
+<tr>
+<td class="c-name"><div class="name-wrap"><span class="org-name">베데스다직업적응훈련시설</span></div><div class="org-type">장애인직업적응훈련시설</div></td>
+<td class="c-tel">02-3391-2125</td>
+<td class="c-amt">100,000원</td>
+<td class="c-valid">2025-01-01 ~ 2027-12-31</td>
+<td class="c-hp"><span class="hp-none">미확인</span></td>
+</tr>
+<tr class="addr-row"><td colspan="5" class="addr-cell">📍 서울특별시 노원구  공릉로58마길, 27 나눔아트센터</td></tr>
+<tr>
+<td class="c-name"><div class="name-wrap"><span class="org-name">보담터</span></div><div class="org-type">장애인보호작업장</div></td>
+<td class="c-tel">02-935-0655</td>
+<td class="c-amt">150,000원</td>
+<td class="c-valid">2026-01-01 ~ 2028-12-31</td>
+<td class="c-hp"><span class="hp-none">미확인</span></td>
+</tr>
+<tr class="addr-row"><td colspan="5" class="addr-cell">📍 서울특별시 노원구  중계로, 163 (중계동 308-1)</td></tr>
+<tr>
+<td class="c-name"><div class="name-wrap"><span class="org-name">비전꿈터</span></div><div class="org-type">장애인주간이용시설</div></td>
+<td class="c-tel">070-4896-5252</td>
+<td class="c-amt">200,000원</td>
+<td class="c-valid">2024-07-01 ~ 2027-06-30</td>
+<td class="c-hp"><span class="hp-none">미확인</span></td>
+</tr>
+<tr class="addr-row"><td colspan="5" class="addr-cell">📍 서울 노원구 한글비석로 432 (상계동), 1층</td></tr>
+<tr>
+<td class="c-name"><div class="name-wrap"><span class="org-name">사랑샘</span></div><div class="org-type">장애인단기 거주시설</div></td>
+<td class="c-tel">02-932-4635</td>
+<td class="c-amt">150,000원</td>
+<td class="c-valid">2026-01-01 ~ 2028-12-31</td>
+<td class="c-hp"><span class="hp-none">미확인</span></td>
+</tr>
+<tr class="addr-row"><td colspan="5" class="addr-cell">📍 서울특별시 노원구  중계로, 163 더홈 1층</td></tr>
+<tr>
+<td class="c-name"><div class="name-wrap"><span class="org-name">상계장애인주간보호센터</span></div><div class="org-type">장애인주간이용시설</div></td>
+<td class="c-tel">02-6952-9959</td>
+<td class="c-amt">150,000원</td>
+<td class="c-valid">2026-01-01 ~ 2028-12-31</td>
+<td class="c-hp"><span class="hp-none">미확인</span></td>
+</tr>
+<tr class="addr-row"><td colspan="5" class="addr-cell">📍 서울 노원구 덕릉로115나길 25 (상계동), 상계종합사회복지관 3층 장애인주간보호센터</td></tr>
+<tr>
+<td class="c-name"><div class="name-wrap"><span class="org-name">아름드리꿈터</span></div><div class="org-type">장애인주간이용시설</div></td>
+<td class="c-tel">070-4896-5303</td>
+<td class="c-amt">150,000원</td>
+<td class="c-valid">2024-07-01 ~ 2027-06-30</td>
+<td class="c-hp"><span class="hp-none">미확인</span></td>
+</tr>
+<tr class="addr-row"><td colspan="5" class="addr-cell">📍 서울 노원구 한글비석로 432 (상계동), 2층 ·4층</td></tr>
+<tr>
+<td class="c-name"><div class="name-wrap"><span class="org-name">해맑음보호작업시설</span></div><div class="org-type">장애인보호작업장</div></td>
+<td class="c-tel">02-949-6739</td>
+<td class="c-amt">100,000원</td>
+<td class="c-valid">2024-07-01 ~ 2027-06-30</td>
+<td class="c-hp"><span class="hp-none">미확인</span></td>
+</tr>
+<tr class="addr-row"><td colspan="5" class="addr-cell">📍 서울 노원구 공릉동, 323-15번지</td></tr>
+</tbody>
+</table>
+</div>
+</section>
+<section class="inst-section" data-group="아동·기타" id="g-5">
+<div class="section-head">
+<h3>아동·기타</h3>
+<span class="section-count">14곳</span>
+</div>
+<div class="table-scroll">
+<table class="inst-table">
+<thead><tr><th>기관명 / 유형</th><th>전화</th><th>실습비</th><th>선정 유효기간</th><th>홈페이지</th></tr></thead>
+<tbody>
+<tr>
+<td class="c-name"><div class="name-wrap"><span class="org-name">구립월계지역아동센터</span></div><div class="org-type">지역아동센터</div></td>
+<td class="c-tel">02-997-4216</td>
+<td class="c-amt">150,000원</td>
+<td class="c-valid">2024-07-01 ~ 2027-06-30</td>
+<td class="c-hp"><span class="hp-none">미확인</span></td>
+</tr>
+<tr class="addr-row"><td colspan="5" class="addr-cell">📍 서울특별시 노원구  초안산로1길, 51 월계종합사회복지관 2층</td></tr>
+<tr>
+<td class="c-name"><div class="name-wrap"><span class="org-name">구립하계지역아동센터</span></div><div class="org-type">지역아동센터</div></td>
+<td class="c-tel">02-973-1655</td>
+<td class="c-amt">100,000원</td>
+<td class="c-valid">2026-01-01 ~ 2028-12-31</td>
+<td class="c-hp"><span class="hp-none">미확인</span></td>
+</tr>
+<tr class="addr-row"><td colspan="5" class="addr-cell">📍 서울 노원구 노원로16길 15 (하계동, 중계주공9단지아파트), 하계종합사회복지관 3층</td></tr>
+<tr>
+<td class="c-name"><div class="name-wrap"><span class="org-name">노원장애인자립생활센터어울림</span></div><div class="org-type">기타법인</div></td>
+<td class="c-tel">02-930-8212</td>
+<td class="c-amt">100,000원</td>
+<td class="c-valid">2026-01-01 ~ 2028-12-31</td>
+<td class="c-hp"><span class="hp-none">미확인</span></td>
+</tr>
+<tr class="addr-row"><td colspan="5" class="addr-cell">📍 서울 노원구 동일로242가길 14-8,  J빌딩 2층, 3층</td></tr>
+<tr>
+<td class="c-name"><div class="name-wrap"><span class="org-name">노원중증장애인독립생활센터</span></div><div class="org-type">기타법인</div></td>
+<td class="c-tel">02-933-6539</td>
+<td class="c-amt">200,000원</td>
+<td class="c-valid">2025-07-01 ~ 2028-06-30</td>
+<td class="c-hp"><span class="hp-none">미확인</span></td>
+</tr>
+<tr class="addr-row"><td colspan="5" class="addr-cell">📍 서울 노원구 한글비석로15길 48 (중계동), 현대종합상가 604호</td></tr>
+<tr>
+<td class="c-name"><div class="name-wrap"><span class="org-name">노원희망공간이룸</span></div><div class="org-type">정신재활시설(이용)</div></td>
+<td class="c-tel">02-939-4200</td>
+<td class="c-amt">100,000원</td>
+<td class="c-valid">2024-07-01 ~ 2027-06-30</td>
+<td class="c-hp"><span class="hp-none">미확인</span></td>
+</tr>
+<tr class="addr-row"><td colspan="5" class="addr-cell">📍 서울 노원구 상계5동  , 169-75 2층</td></tr>
+<tr>
+<td class="c-name"><div class="name-wrap"><span class="org-name">동광모자원</span></div><div class="org-type">생활지원시설</div></td>
+<td class="c-tel">02-930-5782</td>
+<td class="c-amt">200,000원</td>
+<td class="c-valid">2026-01-01 ~ 2028-12-31</td>
+<td class="c-hp"><span class="hp-none">미확인</span></td>
+</tr>
+<tr class="addr-row"><td colspan="5" class="addr-cell">📍 서울 노원구 덕릉로 623-1 (중계동), 동광모자원</td></tr>
+<tr>
+<td class="c-name"><div class="name-wrap"><span class="org-name">삼정학교지역아동센터</span></div><div class="org-type">지역아동센터</div></td>
+<td class="c-tel">02-865-5570</td>
+<td class="c-amt">200,000원</td>
+<td class="c-valid">2026-07-01 ~ 2029-06-30</td>
+<td class="c-hp"><span class="hp-none">미확인</span></td>
+</tr>
+<tr class="addr-row"><td colspan="5" class="addr-cell">📍 서울특별시 노원구 동일로215길 48, 101, 102호(성희유치원 건물)</td></tr>
+<tr>
+<td class="c-name"><div class="name-wrap"><span class="org-name">서울노원지역자활센터</span></div><div class="org-type">지역자활센터</div></td>
+<td class="c-tel">02-939-3538</td>
+<td class="c-amt">150,000원</td>
+<td class="c-valid">2026-01-01 ~ 2028-12-31</td>
+<td class="c-hp"><span class="hp-none">미확인</span></td>
+</tr>
+<tr class="addr-row"><td colspan="5" class="addr-cell">📍 서울 노원구 상계2동, 404-7 2층</td></tr>
+<tr>
+<td class="c-name"><div class="name-wrap"><span class="org-name">성모자애드림힐</span></div><div class="org-type">아동양육시설</div></td>
+<td class="c-tel">02-937-6920</td>
+<td class="c-amt">150,000원</td>
+<td class="c-valid">2024-07-01 ~ 2027-06-30</td>
+<td class="c-hp"><span class="hp-none">미확인</span></td>
+</tr>
+<tr class="addr-row"><td colspan="5" class="addr-cell">📍 서울특별시 노원구  덕릉로70가길, 45 성모자애드림힐</td></tr>
+<tr>
+<td class="c-name"><div class="name-wrap"><span class="org-name">열림지역아동센터</span></div><div class="org-type">지역아동센터</div></td>
+<td class="c-tel">02-936-7574</td>
+<td class="c-amt">100,000원</td>
+<td class="c-valid">2024-07-01 ~ 2027-06-30</td>
+<td class="c-hp"><span class="hp-none">미확인</span></td>
+</tr>
+<tr class="addr-row"><td colspan="5" class="addr-cell">📍 서울 노원구 동일로231다길 6 (상계동), B1. 열림지역아동센터</td></tr>
+<tr>
+<td class="c-name"><div class="name-wrap"><span class="org-name">재단법인노원교육복지재단구립상계1동지역아동센터</span></div><div class="org-type">지역아동센터</div></td>
+<td class="c-tel">02-2116-2734</td>
+<td class="c-amt">150,000원</td>
+<td class="c-valid">2026-07-01 ~ 2029-06-30</td>
+<td class="c-hp"><span class="hp-none">미확인</span></td>
+</tr>
+<tr class="addr-row"><td colspan="5" class="addr-cell">📍 서울 노원구 동일로 1697 (상계동), 2층</td></tr>
+<tr>
+<td class="c-name"><div class="name-wrap"><span class="org-name">태릉지역아동센터</span></div><div class="org-type">지역아동센터</div></td>
+<td class="c-tel">070-8163-5591</td>
+<td class="c-amt">200,000원</td>
+<td class="c-valid">2026-01-01 ~ 2028-12-31</td>
+<td class="c-hp"><span class="hp-none">미확인</span></td>
+</tr>
+<tr class="addr-row"><td colspan="5" class="addr-cell">📍 서울특별시 노원구  동일로174길, 9-4 2층</td></tr>
+<tr>
+<td class="c-name"><div class="name-wrap"><span class="org-name">평화정신재활시설</span></div><div class="org-type">정신재활시설(이용)</div></td>
+<td class="c-tel">02-949-0121</td>
+<td class="c-amt">100,000원</td>
+<td class="c-valid">2024-01-01 ~ 2026-12-31</td>
+<td class="c-hp"><span class="hp-none">미확인</span></td>
+</tr>
+<tr class="addr-row"><td colspan="5" class="addr-cell">📍 서울 노원구 노원로 331 (중계동, 시영3단지목련아파트), 331 시영3단지목련아파트 (평화종합사회복지관 3층)</td></tr>
+<tr>
+<td class="c-name"><div class="name-wrap"><span class="org-name">하늘품의집지역아동센터</span></div><div class="org-type">지역아동센터</div></td>
+<td class="c-tel">02-934-0320</td>
+<td class="c-amt">200,000원</td>
+<td class="c-valid">2026-07-01 ~ 2029-06-30</td>
+<td class="c-hp"><span class="hp-none">미확인</span></td>
+</tr>
+<tr class="addr-row"><td colspan="5" class="addr-cell">📍 서울 노원구 상계로23다길 33 (상계동), 1층</td></tr>
+</tbody>
+</table>
+</div>
+</section>
+</section>
+
+<!-- 6. 리소스 -->
+<section class="block" id="resources">
+<div class="block-title"><span class="idx">6</span>신청·확인 바로가기</div>
+<p class="block-desc">실습 신청과 현재 모집 여부를 확인할 수 있는 핵심 사이트입니다.</p>
+<div class="res-grid">
+<a class="res-card" href="https://www.welfare.net/prm/find-training-center/current-stat" target="_blank" rel="noopener">
+<div class="res-top"><h4>한국사회복지사협회 현장실습센터</h4><span class="arrow"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7M17 7H8M17 7V16"/></svg></span></div>
+<span class="res-url">welfare.net/prm/find-training-center</span>
+<p>실습기관 선정현황 검색(지역·선정상태 필터), 선정확인서, 실습생 모집 게시판. 본 리스트의 원본 출처.</p>
+</a>
+<a class="res-card" href="https://saswc.org/job03" target="_blank" rel="noopener">
+<div class="res-top"><h4>서울시사회복지관협회 실습게시판</h4><span class="arrow"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7M17 7H8M17 7V16"/></svg></span></div>
+<span class="res-url">saswc.org/job03</span>
+<p>서울 지역 복지관들이 <b>실시간으로 실습생 모집공고를 올리는 게시판</b>. 노원구 복지관 공고도 여기서 확인 가능.</p>
+</a>
+<a class="res-card" href="https://www.bokji.net/job/trd/04.bokji" target="_blank" rel="noopener">
+<div class="res-top"><h4>복지넷 사회복지실습 모집</h4><span class="arrow"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7M17 7H8M17 7V16"/></svg></span></div>
+<span class="res-url">bokji.net</span>
+<p>한국사회복지협의회 복지넷의 전국 실습 모집공고 게시판. 노원 외 지역도 함께 탐색할 때 유용.</p>
+</a>
+<a class="res-card" href="https://www.nowonbokjisaem.co.kr/" target="_blank" rel="noopener">
+<div class="res-top"><h4>노원 복지샘 (지역 플랫폼)</h4><span class="arrow"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7M17 7H8M17 7V16"/></svg></span></div>
+<span class="res-url">nowonbokjisaem.co.kr</span>
+<p>노원구 복지기관 통합 정보 플랫폼. 기관별 소개·연락처를 한 번에 조회할 때 참고.</p>
+</a>
+</div>
+</section>
+
+<div class="disclaimer">
+<b>안내 ·</b> 기관 목록·전화·실습비·선정 유효기간은 2026-07-14 기준 한국사회복지사협회 현장실습센터 선정현황 데이터를 기반으로 하며, 홈페이지 주소는 웹 검색으로 확인한 공식 사이트입니다. 실습비·모집 인원·접수 일정은 기관 사정에 따라 변경될 수 있으므로 <b>지원 전 각 기관에 직접 확인</b>하시기 바랍니다. 시간 기준·인정 요건은 본인이 소속된 대학/양성기관의 실습 지침을 함께 따라야 합니다.
+</div>
+</main>
+</div>
+
+<script>
+document.querySelectorAll('.chip').forEach(function(chip){
+  chip.addEventListener('click', function(){
+    document.querySelectorAll('.chip').forEach(function(c){c.classList.remove('active')});
+    chip.classList.add('active');
+    var f = chip.getAttribute('data-filter');
+    document.querySelectorAll('.inst-section').forEach(function(sec){
+      sec.style.display = (f==='all' || sec.getAttribute('data-group')===f) ? '' : 'none';
+    });
+  });
+});
+</script>
+</body>
+</html>
